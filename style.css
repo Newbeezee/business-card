@@ -188,6 +188,11 @@ h2 {
 }
 
 /* ---------- Кнопка ---------- */
+.hero-text .button {
+  display: block;
+  width: max-content;
+  margin: 0 auto;
+}
 .button {
   display: inline-block;
   padding: 0.625rem 1.25rem;
